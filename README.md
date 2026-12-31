@@ -4,7 +4,7 @@ I'm a master's student in Information Technology (INFOTECH) at the University of
 
 **I'm looking for a student job (Werkstudent) in software or IT in the Stuttgart area.** I can start right away, for up to 20 hours a week in lecture periods and full-time in semester breaks.
 
-[Message me on LinkedIn](https://www.linkedin.com/in/vivekkalmath)
+[See my portfolio](https://vivekanandaswamikalmat.github.io/portfolio/) · [Message me on LinkedIn](https://www.linkedin.com/in/vivekkalmath)
 
 ## What I've worked on
 
